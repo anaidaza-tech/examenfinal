@@ -1,0 +1,7 @@
+# Proyecto de Quartus. Abrir con File -> Open Project
+QUARTUS_VERSION = "13.0"
+DATE = "12:00:00  November 24, 2026"
+
+# Revisions
+
+PROJECT_REVISION = "alu"
